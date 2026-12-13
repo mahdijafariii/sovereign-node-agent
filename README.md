@@ -1,9 +1,15 @@
-# Sovereign AI Node Agent
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Sovereign AI Node Agent" />
+</p>
+
+<div align="center">
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![vLLM](https://img.shields.io/badge/vLLM-0.6.0-blue.svg)](https://github.com/vllm-project/vllm)
 [![Ray Distributed](https://img.shields.io/badge/Ray-2.30+-009688.svg?style=flat)](https://www.ray.io/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+</div>
 
 
 Sovereign AI Node Agent is an autonomous, high-throughput distributed inference engine for self-hosted LLM deployments. Built for heterogeneous on-premise infrastructure, it benchmarks local GPU silicon, detects local offline model weights and Docker archives, initializes optimized vLLM runtimes, and seamlessly registers itself with the Central Control Plane over a secure zero-trust WireGuard mesh.

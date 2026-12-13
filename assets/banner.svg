@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Sovereign AI Node Agent">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="900" height="195" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="900" height="4" rx="2" fill="url(#bar)"/>
+  <text x="40" y="46" class="mono" font-size="12" fill="#818cf8">DISTRIBUTED LLM INFERENCE · vLLM + RAY</text>
+  <text x="40" y="92" class="sans" font-size="38" font-weight="800" fill="#f8fafc">Sovereign AI Node Agent</text>
+  <text x="40" y="124" class="sans" font-size="15.5" fill="#94a3b8">Autonomous GPU worker with 4-tier hardware diagnostics &amp; WireGuard mesh registration</text>
+  <rect x="40" y="146" width="115" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="0.9"/>
+    <text x="97.6" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#e2e8f0">vLLM Runtime</text>
+    <rect x="167.2" y="146" width="130" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="0.9"/>
+    <text x="232.4" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#e2e8f0">Ray Multi-Node</text>
+    <rect x="309.59999999999997" y="146" width="146" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="0.9"/>
+    <text x="382.4" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#e2e8f0">4-Tier GPU Probe</text>
+    <rect x="467.19999999999993" y="146" width="100" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="0.9"/>
+    <text x="517.2" y="163" text-anchor="middle" class="mono" font-size="11.5" fill="#e2e8f0">Air-Gapped</text>
+    
+</svg>
